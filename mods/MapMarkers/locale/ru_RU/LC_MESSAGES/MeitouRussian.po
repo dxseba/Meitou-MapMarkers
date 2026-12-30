@@ -1,0 +1,107 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "map=not shown"
+msgstr "Карта = не показана"
+
+msgid "Markers"
+msgstr "Маркеры"
+
+msgid "Show or hide saved Map Markers"
+msgstr "Показать или скрыть сохраненные маркеры карт"
+
+msgid "Map markers: diagnostics snapshot"
+msgstr "Картографические маркеры: диагностический снимок"
+
+msgid "Map markers: detailed log"
+msgstr "Картографические маркеры: подробный журнал"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Enable Map-markers map UI and runtime behavior"
+msgstr "Включить Mapmarkers map UI и поведение во время выполнения"
+
+msgid "Markers visible"
+msgstr "Видимые маркеры"
+
+msgid "Shows the markers on the world map; the map's Markers: On/Off button switches it too."
+msgstr "Показаны маркеры на карте мира; маркеры карты: кнопка «Включено/выключено» также переключает ее."
+
+msgid "Close editor on map close"
+msgstr "Близкий редактор на карте Близкий"
+
+msgid "Clear selection and close the marker editor when the world map closes"
+msgstr "Четкий выбор и закрытие редактора маркеров, когда карта мира закроется"
+
+msgid "Show hover labels"
+msgstr "Показать этикетки на виселице"
+
+msgid "Show marker type and label text when hovering a marker on the world map"
+msgstr "Показать тип маркера и текст этикетки при наведении маркера на карту мира"
+
+msgid "Hover label text colour"
+msgstr "Цвет текста этикетки Hover"
+
+msgid "#RRGGBB or #RRGGBBAA; an invalid value draws the default #F5F5F5"
+msgstr "#RRGGBB или #RRGGBBAA. При ошибке используется цвет #F5F5F5"
+
+msgid "Hover label background colour"
+msgstr "Цвет фоновой этикетки"
+
+msgid "#RRGGBB or #RRGGBBAA; an invalid value draws the default #1A1A1AF2"
+msgstr "# RRGGBB или #RRGGBBAA; недействительное значение рисует по умолчанию #1A1A1AF2"
+
+msgid "Default marker type"
+msgstr "Тип маркера по умолчанию"
+
+msgid "The type a middle click gives a new marker."
+msgstr "Тип среднего клика дает новый маркер."
+
+msgid "Debug logging"
+msgstr "Отладочный журнал"
+
+msgid "debug_logging: hover and editor diagnostics in the mod log (Ctrl+Alt+F8 switches it; Ctrl+Alt+F7 logs one snapshot)."
+msgstr "debug_logging: диагностика нависания и редактора в журнале модовCtrl+Alt+F8 переключать его; Ctrl+Alt+F7 Запись одного снимка."
+
+msgid "Editor moved"
+msgstr "Редактор переехал"
+
+msgid "Editor left"
+msgstr "Редактор ушел"
+
+msgid "Editor top"
+msgstr "Главный редактор"
+
+msgid "MMB new marker | LMB move | Enter save\nDel or the button - delete | RMB deselect"
+msgstr "MMB новый маркер | LMB перемещение | Enter save\nDel или кнопка - удалите | RMB deselect"
+
+msgid "Markers: On"
+msgstr "Маркеры: On"
+
+msgid "Markers: Off"
+msgstr "Маркеры: Off"
+
+msgid "Type:"
+msgstr "Тип:"
+
+msgid "Center"
+msgstr "Центр"
+
+
+msgid "Mine / Resource"
+msgstr "Рудник / Ресурс"
+
+msgid "Base / Outpost"
+msgstr "База / Аванпост"
+
+msgid "Trader / Shop"
+msgstr "Торговец / Магазин"
+
+msgid "Safe Spot / Bed / Recovery"
+msgstr "Безопасное место / кровать / Восстановление"
+
+msgid "Marker"
+msgstr "Метка"

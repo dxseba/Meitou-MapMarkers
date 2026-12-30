@@ -29,6 +29,7 @@ public sealed class MapMarkersMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         s_context = context;
         AddOriginalTranslations(context);
         s_group = context.AddSettings(Settings);
